@@ -1,10 +1,10 @@
 @echo off
 :: ATUALIZAÇÃO SILENCIOSA PARA WINDOWS 11 (Mantendo arquivos e apps)
 :: O /WAIT garante que o script pause até que a primeira fase termine.
-START /WAIT "Atualizando Win11" "C:\Users\rerbe\Downloads\Iso\setup.exe" /Auto Upgrade /quiet /DynamicUpdate Disable /NoReboot
+START /WAIT "Atualizando Win11" "C:\Users\Downloads\Iso\setup.exe" /Auto Upgrade /quiet /DynamicUpdate Disable /NoReboot
 
 :: Opcional: Cria um log para você saber que a primeira fase terminou.
-ECHO W11_Upgrade_Fase1_Concluida em %DATE% %TIME% > "C:\Users\rerbe\Downloads\Iso\install_log.txt" 
+ECHO W11_Upgrade_Fase1_Concluida em %DATE% %TIME% > "C:\Users\Downloads\Iso\install_log.txt" 
 
 :: ***************************************************************
 :: ADIÇÃO: PRÓXIMOS PASSOS PÓS-PRIMEIRA FASE
@@ -24,4 +24,5 @@ ECHO O PC irá reiniciar em 60 segundos. Pressione CTRL+C para cancelar.
 shutdown /r /t 60 
 
 :: OPÇÃO 2: Reinicia IMEDIATAMENTE (Descomente se preferir)
+
 :: shutdown /r /t 0
